@@ -1,0 +1,14 @@
+body {
+  color: #1e293b;
+  font-family: Arial, sans-serif;
+}
+
+.heading {
+  color: teal;
+}
+
+#title {
+  color: red;
+}
+
+/* Specificity: h1 (0,0,0,1) | .heading (0,0,1,0) | .box .heading (0,0,2,0) | #title (0,1,0,0) | div.box h1#title (0,1,2,1) */

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Day 15 — Flexbox</title>
+  <link rel="stylesheet" href="day15.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="#top" class="brand">Jubril Abdulkabir</a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="#practice">Practice</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero-content">
+      <img src="images/jayphoto.PNG" alt="Portrait of Jubril Abdulkabir" width="110" height="110" />
+      <h1>Flexbox Layouts</h1>
+      <p>Aligned rows, wrapped cards, and centered hero sections.</p>
+    </div>
+  </section>
+
+  <main class="page">
+    <section id="practice" class="panel">
+      <h2>Practice Container (Row &amp; Column)</h2>
+      <p class="hint">
+        Toggle <code>.practice-row--column</code> in DevTools (or uncomment it in CSS) to swap the main and cross axes.
+      </p>
+      <div class="practice-row">
+        <div class="box box-1">Box 1</div>
+        <div class="box box-2">Box 2</div>
+        <div class="box box-3">Box 3</div>
+        <div class="box box-4">Box 4</div>
+      </div>
+    </section>
+
+    <section id="services" class="panel">
+      <h2>Services</h2>
+      <div class="services">
+        <article class="service-card">
+          <h3>Web Design</h3>
+          <p>Clean semantic HTML5 and responsive CSS layouts built for clarity and speed.</p>
+        </article>
+        <article class="service-card">
+          <h3>Backtest Tooling</h3>
+          <p>Structured Python evaluation workflows, unit tests, and diagnostic reports.</p>
+        </article>
+        <article class="service-card">
+          <h3>Technical Tutoring</h3>
+          <p>Step-by-step guidance on Git workflows, box model debugging, and fundamentals.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="panel">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:abdulkabirjubril01@gmail.com">abdulkabirjubril01@gmail.com</a></p>
+    </section>
+  </main>
+</body>
+</html>

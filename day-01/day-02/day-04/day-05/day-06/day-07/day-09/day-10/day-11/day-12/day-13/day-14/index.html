@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Day 14 — CSS Positioning</title>
+  <link rel="stylesheet" href="day14.css" />
+</head>
+<body id="top">
+  <header class="navbar">
+    <nav aria-label="Primary">
+      <a href="#practice">Practice</a>
+      <a href="#badge-demo">Badge</a>
+      <a href="#z-demo">z-index</a>
+      <a href="#tall-section">Scroll</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section id="practice" class="panel">
+      <h1>Day 14: Positioning</h1>
+      <div class="relative-demo">
+        <div class="box-normal">Normal flow</div>
+        <div class="box-relative">position: relative (top/left offset)</div>
+      </div>
+    </section>
+
+    <section id="badge-demo" class="panel">
+      <div class="card">
+        <span class="badge">Featured</span>
+        <img src="images/jayphoto.PNG" alt="Portrait of Jubril Abdulkabir" width="120" height="120" />
+        <h2>Jubril Abdulkabir</h2>
+        <p>Card uses position: relative; badge uses position: absolute.</p>
+      </div>
+    </section>
+
+    <section id="z-demo" class="panel">
+      <h2>z-index Overlap</h2>
+      <div class="stack-stage">
+        <div class="layer-low">z-index: 1 (under)</div>
+        <div class="layer-high">z-index: 20 (on top)</div>
+      </div>
+    </section>
+
+    <section id="tall-section" class="panel tall">
+      <h2>Scroll Spacer Section</h2>
+      <p>Scroll down, then back up to verify the sticky navbar stays pinned and no content bleeds through.</p>
+    </section>
+  </main>
+
+  <a href="#top" class="back-to-top" aria-label="Back to top">↑ Top</a>
+</body>
+</html>
