@@ -1,0 +1,157 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Space Grotesk", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  background-color: #0f172a;
+  color: #e2e8f0;
+  overflow-x: hidden;
+}
+
+/* Mobile-first navbar (375px+) */
+.navbar {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1rem;
+  background-color: #1e293b;
+  border-bottom: 1px solid #334155;
+}
+
+.brand {
+  color: #38bdf8;
+  font-weight: 700;
+  font-size: 1.125rem;
+  text-decoration: none;
+}
+
+.navbar ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  color: #e2e8f0;
+  text-decoration: none;
+}
+
+/* Mobile-first page layout */
+.page-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  width: 100%;
+  max-width: 100%;
+  padding: 1rem;
+}
+
+.main,
+.aside,
+.footer {
+  width: 100%;
+  background-color: #1e293b;
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+
+.main h1 {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+}
+
+/* Mobile-first 1-column gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.gallery img {
+  width: 100%;
+  height: 12.5rem;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.gallery .featured {
+  grid-column: auto;
+}
+
+/* Tablet and up (768px+) */
+@media (min-width: 768px) {
+  .navbar {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+  }
+
+  .navbar ul {
+    flex-direction: row;
+    gap: 1.25rem;
+  }
+
+  .page-grid {
+    padding: 1.5rem;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery .featured {
+    grid-column: span 2;
+  }
+}
+
+/* Desktop (1024px+) */
+@media (min-width: 1024px) {
+  html {
+    font-size: 17px;
+  }
+
+  .page-grid {
+    max-width: 72rem;
+    margin: 0 auto;
+    grid-template-columns: 1fr 17rem;
+    grid-template-areas:
+      "main   aside"
+      "footer footer";
+  }
+
+  .main {
+    grid-area: main;
+  }
+
+  .aside {
+    grid-area: aside;
+  }
+
+  .footer {
+    grid-area: footer;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
