@@ -1,15 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Day 18 - Coming Soon</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Day 18 — CV, Transitions & CSS Variables</title>
+  <link rel="stylesheet" href="./day18.css" />
 </head>
 <body>
-  <main>
-    <h1>Day 18 is coming soon</h1>
-    <p>This lesson has not been added to the challenge yet.</p>
-    <a href="../">Back to all lessons</a>
+  <main class="container">
+    <nav class="topbar" aria-label="Challenge navigation">
+      <a class="btn btn-secondary" href="../index.html">← Hub</a>
+      <span class="badge">Day 18 / 30 • Hover, Transitions &amp; Variables</span>
+    </nav>
+
+    <header class="card hero">
+      <img class="avatar" src="../assets/images/jayphoto.PNG" alt="Portrait of Jay" />
+      <div>
+        <h1>Super Jay</h1>
+        <p class="subtitle">Junior Web &amp; Mobile Developer • HTML, CSS, Next.js &amp; Expo</p>
+        <div class="actions">
+          <a class="btn" href="#projects">View Projects</a>
+          <a class="btn btn-secondary" href="https://github.com/Jubriljay/30-DAYS-CODING-CHALLENGE-WITH-TS-ACADEMY" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="projects" class="grid-2">
+      <article class="card">
+        <h2>Experience &amp; Training</h2>
+        <p>
+          Completed HTML and CSS modules at TS Academy, building responsive layouts,
+          accessible controls, and structured multi-day challenge pages.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>Active Builds</h2>
+        <p>
+          Developing mobile and web interfaces with clean design tokens, keyboard-friendly
+          focus states, and smooth state transitions.
+        </p>
+      </article>
+    </section>
+
+    <section class="card">
+      <h2>Media Reel</h2>
+      <div class="grid-2">
+        <div>
+          <h3>Showreel Video</h3>
+          <video class="media-frame" controls preload="metadata" src="../assets/video/jayvideo.MP4" alt="E.D.M Producer"> 
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <div>
+          <h3>E.D.M Music</h3>
+          <audio class="media-frame" controls preload="metadata" src="../assets/audio/jaymusic.mp3" alt="E.D.M Track">
+            Your browser does not support the audio tag.
+          </audio>
+        </div>
+      </div>
+    </section>
   </main>
 </body>
 </html>

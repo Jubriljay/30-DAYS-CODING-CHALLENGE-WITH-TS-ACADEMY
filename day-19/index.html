@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Super Jay Coffee Bar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik+Doodle+Shadow&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./day19.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-bar" aria-label="Primary navigation">
+      <a class="brand" href="#hero">Super Jay Coffee Bar</a>
+      <ul class="nav-links">
+        <li><a class="nav-link" href="#services">Menu</a></li>
+        <li><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-inner">
+        <h1 class="rubik-doodle-shadow-regular">Small Morning Roasts</h1>
+        <p class="hero-copy">
+          Naturally leavened sourdough, flaky pastries, and pour-over coffee baked
+          fresh every morning.
+        </p>
+        <a class="btn" href="#contact">Reserve a Table or Order</a>
+      </div>
+    </section>
+
+    <section id="services" class="container">
+      <h2 class="section-title">Featured Offerings</h2>
+      <p class="section-lead">Three staples prepared daily from scratch.</p>
+      <div class="cards-row">
+        <article class="card">
+          <h3 class="card-title">Country Sourdough</h3>
+          <p class="card-copy">24-hour fermented loaves with a caramelized crust and open crumb.</p>
+        </article>
+        <article class="card">
+          <h3 class="card-title">Laminated Pastries</h3>
+          <p class="card-copy">Butter croissants, cardamom knots, and seasonal fruit danishes.</p>
+        </article>
+        <article class="card">
+          <h3 class="card-title">Seasonal Espresso</h3>
+          <p class="card-copy">Single-origin shots and silky cortados dialed in every morning.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery" class="container">
+      <h2 class="section-title">Gallery</h2>
+      <p class="section-lead">Snapshots from the bakehouse and counter.</p>
+      <div class="gallery-grid">
+        <figure class="gallery-item">
+          <img class="gallery-img" src="../assets/images/bakerypic.jpeg" alt="Bakehouse showcase frame one" />
+          <figcaption class="gallery-caption">Morning bake — Crust &amp; crumb study</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img class="gallery-img" src="../assets/images/foodpic.jpeg" alt="Bakehouse showcase frame two" />
+          <figcaption class="gallery-caption">Counter prep — Pastry tray lineup</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img class="gallery-img" src="../assets/images/snackspic.jpeg" alt="Bakehouse showcase frame three" />
+          <figcaption class="gallery-caption">Coffee bar — Pour-over station</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="contact" class="container">
+      <h2 class="section-title">Contact</h2>
+      <p class="section-lead">Planning a catering box or have a question? Send a message.</p>
+      <form class="contact-form" action="#" method="post">
+        <div class="field-group">
+          <label class="field-label" for="name">Name</label>
+          <input class="field-input" id="name" name="name" type="text" required />
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="email">Email</label>
+          <input class="field-input" id="email" name="email" type="email" required />
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="message">Message</label>
+          <textarea class="field-input" id="message" name="message" rows="4" required></textarea>
+        </div>
+        <button class="btn" type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-copy">Comeback to Super Jay Coffee Bar</p>
+  </footer>
+</body>
+</html>
