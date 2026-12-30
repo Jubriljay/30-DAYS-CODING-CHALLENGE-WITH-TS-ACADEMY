@@ -1,10 +1,10 @@
 :root {
-  --bg: #0b0f17;
+  --bg: #05183d;
   --surface: #131a26;
   --surface-alt: #182233;
   --border: #27354c;
   --text: #e9eff8;
-  --muted: #a6b7cf;
+  --muted: #115ec9;
   --primary: #1758b7;
   --primary-hover: #0b2a6b;
   --accent: #ffd52e;
@@ -291,7 +291,6 @@ body {
   border-color: var(--accent);
 }
 
-/* Footer */
 .site-footer {
   border-top: 1px solid var(--border);
   padding: 1.5rem 1.25rem;

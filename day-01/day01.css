@@ -1,0 +1,17 @@
+body {
+    background-color: rgb(1, 4, 44);
+    backdrop-filter: inherit;
+    background-repeat: initial;
+    color-interpolation-filters: sRGB;
+    text-align: center;
+    text-wrap: inherit;
+    text-rendering: optimizeSpeed;
+    text-box: var();
+    text-decoration-color: blanchedalmond;
+}
+h1,h2,h3 {
+color: rgb(10, 113, 182);
+text-align: center;
+padding: 0.6em;
+text-overflow: ellipsis;
+}
